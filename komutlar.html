@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Komutlar | Kelime Oyunu Botu</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <img src="images/logo.png" alt="Kelime Oyunu Logo">
+                    <span>Kelime Oyunu</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="ozellikler.html">Özellikler & Kurallar</a></li>
+                    <li><a href="komutlar.html" class="active">Komutlar</a></li>
+                    <li><a href="istatistikler.html">İstatistikler</a></li>
+                    <li><a href="iletisim.html">İletişim</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <section>
+                <h2 class="section-title">🤖 Kullanıcı Komutları</h2>
+                <div class="command-list">
+                    <div class="command-card">
+                        <div class="cmd-header">
+                            <span class="cmd-name">/sözlük [kelime]</span>
+                        </div>
+                        <p class="cmd-desc">Yazdığın kelimenin anlamını, kökenini ve dil bilgisel özelliklerini getirir.
+                        </p>
+                    </div>
+                    <div class="command-card">
+                        <div class="cmd-header">
+                            <span class="cmd-name">/liderlik sunucu</span>
+                        </div>
+                        <p class="cmd-desc">Bu sunucudaki en yüksek puanlı oyuncuları gösterir.</p>
+                    </div>
+                    <div class="command-card">
+                        <div class="cmd-header">
+                            <span class="cmd-name">/liderlik genel</span>
+                        </div>
+                        <p class="cmd-desc">Botun bulunduğu tüm sunucular arasındaki Global Lig sıralamasını gösterir.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2 class="section-title">🛠️ Yönetici Komutları</h2>
+                <div class="command-list">
+                    <div class="command-card admin">
+                        <div class="cmd-header">
+                            <span class="cmd-name">/kanal-ayarla [kanal]</span>
+                        </div>
+                        <p class="cmd-desc">Oyunu başlatır ve oynanacağı kanalı belirler.</p>
+                    </div>
+                    <div class="command-card admin">
+                        <div class="cmd-header">
+                            <span class="cmd-name">/ayarlar görüntüle</span>
+                        </div>
+                        <p class="cmd-desc">Sunucudaki aktif oyun kurallarını listeler.</p>
+                    </div>
+                    <div class="command-card admin">
+                        <div class="cmd-header">
+                            <span class="cmd-name">/ayarlar düzenle [ayar] [değer]</span>
+                        </div>
+                        <p class="cmd-desc">Oyun kurallarını özelleştirmeni sağlar (Arka arkaya oynama, Küfür filtresi,
+                            Max skor, Otomatik silme vb.).</p>
+                    </div>
+                    <div class="command-card admin">
+                        <div class="cmd-header">
+                            <span class="cmd-name">/sıfırla</span>
+                        </div>
+                        <p class="cmd-desc">Oyunu ve kullanılan tüm kelimeleri sıfırlar. Yeni bir mücadele başlatır.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Kelime Oyunu Botu. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
